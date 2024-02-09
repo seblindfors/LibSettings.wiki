@@ -63,7 +63,7 @@ otherwise it will be registered with `Settings.RegisterCanvasLayoutSubcategory`.
 | Field | Type | Description |
 |-------|------|-------------|
 | frame | [LibSettings.Canvas](#libsettingscanvas) | Frame to insert in the canvas |
-| anchor | [LibSettings.Anchors](#libsettingsanchors) | Anchor points for the frame inside the canvas | 
+| anchor | [LibSettings.Anchors](#libsettingsanchors) | Anchor point(s) for the frame inside the canvas | 
 
 # Widget
 
