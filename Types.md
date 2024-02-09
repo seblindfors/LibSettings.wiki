@@ -63,6 +63,7 @@ otherwise it will be registered with `Settings.RegisterCanvasLayoutSubcategory`.
 | Field | Type | Description |
 |-------|------|-------------|
 | frame | [LibSettings.Canvas](#libsettingscanvas) | Frame to insert in the canvas |
+| anchor | [LibSettings.Anchors](#libsettingsanchors) | Anchor points for the frame inside the canvas | 
 
 # Widget
 
@@ -281,18 +282,9 @@ Represents either a single function or a sequential table of functions. Predicat
 
 Represents either a single string or a sequential table of strings. Events are identifiers used to handle specific situations or changes in state.
 
-## LibSettings.Option
-
-| Field | Type | Description |
-|-------|------|-------------|
-| value | any | Value of the option |
-| name  | string | Display name of the option |
-| tooltip | string | Optional tooltip line for the option |
-| disabled | boolean | Option is disabled |
-
 ## LibSettings.OptionList
 
-**Mutation:** [LibSettings.Option](#libsettingsoption)
+**Mutation:** [Blizzard.Option](#blizzardoption)
 
 | Field | Type | Description |
 |-------|------|-------------|
@@ -305,6 +297,22 @@ Represents either a single string or a sequential table of strings. Events are i
 | Index | Type | Description |
 |-------|------|-------------|
 | i  | [LibSettings.OptionList](#libsettingsoptionlist) | The `i`th option in the table, where `i` is the index of the option |
+
+## LibSettings.AnchorList
+
+**Mutation:** [Blizzard.Anchor](#blizzardanchor)
+
+| Field | Type | Description |
+|-------|------|-------------|
+| [1] | any | Value of the option |
+| [2] | string | Display name of the option |
+| [3] | string | Optional tooltip line for the option |
+
+## LibSettings.Anchors
+
+| Index | Type | Description |
+|-------|------|-------------|
+| i  | [LibSettings.AnchorList](#libsettingsanchorlist) | The `i`th option in the table, where `i` is the index of the anchor |
 
 # Functions
 
@@ -625,9 +633,19 @@ local dropDownProps = {
 
 **Description:** Internal object containing an anchor point with X and Y offsets.
 
-
 | Field | Type | Description |
 |-------|------|-------------|
 | p | [FramePoint](https://warcraft.wiki.gg/wiki/FramePoint) | Anchor point relative to parent
 | x | number | X-offset
 | y | number | Y-offset
+
+## Blizzard.Option
+
+**Description:** Internal object containing a dropdown option.
+
+| Field | Type | Description |
+|-------|------|-------------|
+| value | any | Value of the option |
+| name  | string | Display name of the option |
+| tooltip | string | Optional tooltip line for the option |
+| disabled | boolean | Option is disabled |
