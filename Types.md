@@ -281,12 +281,6 @@ Represents either a single function or a sequential table of functions. Predicat
 
 Represents either a single string or a sequential table of strings. Events are identifiers used to handle specific situations or changes in state.
 
-## LibSettings.Layout
-
-`table`
-
-Represents the layout of a settings page. This is a table that contains the properties and methods of the layout.
-
 ## LibSettings.Option
 
 | Field | Type | Description |
