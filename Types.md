@@ -451,7 +451,7 @@ LibSettings({
 |------|------|-------------|
 | internal | [LibSettings.Setting](#libsettingssetting) | The properties table of the setting. |
 
-**Returns:** An array of [LibSettings.Option](#libsettingsoption) objects.
+**Returns:** An array of [Blizzard.Option](#blizzardoption) objects.
 
 **Example:** (using [LibSettings.OptionList](#libsettingsoptionlist) and a generator)
 
