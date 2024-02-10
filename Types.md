@@ -42,17 +42,6 @@
 
 # Category
 
-## LibSettings.Category.Vertical
-
-**Inherits:** [LibSettings.Setting](#libsettingssetting)
-
-**Description:** Vertical layout container. If this is the root node, it will be registered with `Settings.RegisterVerticalLayoutCategory`,
-otherwise it will be registered with `Settings.RegisterVerticalLayoutSubcategory`.
-
-| Field | Type | Description |
-|-------|------|-------------|
-| [1] | table<i, [LibSettings.ListItem](#libsettingslistitem)> | List of child elements |
-
 ## LibSettings.Category.Canvas
 
 **Inherits:** [LibSettings.ListItem](#libsettingslistitem)
@@ -65,62 +54,18 @@ otherwise it will be registered with `Settings.RegisterCanvasLayoutSubcategory`.
 | frame | [LibSettings.Canvas](#libsettingscanvas) | Frame to insert in the canvas |
 | anchor | [LibSettings.Anchors](#libsettingsanchors) | Anchor point(s) for the frame inside the canvas | 
 
-# Widget
-
-## LibSettings.Types.Header
-
-**Inherits:** [LibSettings.ListItem](#libsettingslistitem)
-
-**Description:** Simple text header in a vertical layout.
-
-**Template:** `SettingsListSectionHeaderTemplate`
-
-## LibSettings.Types.Spacer
-
-**Inherits:** [LibSettings.ListItem](#libsettingslistitem)
-
-**Description:** A blank line in a vertical layout.
-
-**Template:** `SettingsCategoryListSpacerTemplate`
-
-## LibSettings.Types.ExpandableSection
-
-**Inherits:** [LibSettings.ListItem](#libsettingslistitem)
-
-**Description:** Inline section that can be expanded and collapsed, and hides/shows child widgets in response.
-
-**Template:** `SettingsExpandableSectionTemplate`
-
-| Field | Type | Description |
-|-------|------|-------------|
-| expanded | boolean | Whether the section is expanded or not |
-
-## LibSettings.Types.Key
+## LibSettings.Category.Vertical
 
 **Inherits:** [LibSettings.Setting](#libsettingssetting)
 
-**Description:** Custom binding container which responds to keyboard and gamepad input.
-
-**Template:** `CustomBindingButtonTemplate`
-
-| Field | Type | Description |
-|-------|------|-------------|
-| agnostic | boolean | Key chord is agnostic to meta key side |
-| single | boolean | Key chord is single key |
-
-## LibSettings.Types.Element
-
-**Inherits:** [LibSettings.Variable](#libsettingsvariable)
-
-**Description:** Generic element with a name container in a vertical layout. Used for custom widgets.
-
-**Template:** `SettingsListElementTemplate`
+**Description:** Vertical layout container. If this is the root node, it will be registered with `Settings.RegisterVerticalLayoutCategory`,
+otherwise it will be registered with `Settings.RegisterVerticalLayoutSubcategory`.
 
 | Field | Type | Description |
 |-------|------|-------------|
-| width | number | Width of the element (default: 280px) |
-| height | number | Height of the element (default: 26px) |
-| extent | number | Extent of the element (height + padding) |
+| [1] | table<i, [LibSettings.ListItem](#libsettingslistitem)> | List of child elements |
+
+# Widget
 
 ## LibSettings.Types.Binding
 
@@ -157,33 +102,6 @@ otherwise it will be registered with `Settings.RegisterCanvasLayoutSubcategory`.
 |-------|------|-------------|
 | default | boolean | Default value of the checkbox |
 
-## LibSettings.Types.DropDown
-
-**Inherits:** [LibSettings.Setting](#libsettingssetting)
-
-**Description:** Dropdown with single value selection.
-
-**Template:** `SettingsDropDownControlTemplate`
-
-| Field | Type | Description |
-|-------|------|-------------|
-| default | any | Default value of the dropdown |
-| options | [LibSettings.Options](#libsettingsoptions) / [LibSettings.OptGen](#libsettingsoptgen) | Options table or generator |
-
-## LibSettings.Types.Slider
-
-**Inherits:** [LibSettings.Setting](#libsettingssetting)
-
-**Template:** `SettingsSliderControlTemplate`
-
-| Field | Type | Description |
-|-------|------|-------------|
-| default | number | Default value of the slider |
-| min | number | Minimum value of the slider |
-| max | number | Maximum value of the slider |
-| step | number | Step value of the slider |
-| format | function | Function to format the slider value |
-
 ## LibSettings.Types.CheckBoxDropDown
 
 **Inherits:** [LibSettings.Types.CheckBox](#libsettingstypecheckbox)
@@ -207,6 +125,88 @@ otherwise it will be registered with `Settings.RegisterCanvasLayoutSubcategory`.
 | Field | Type | Description |
 |-------|------|-------------|
 | [1] | [LibSettings.Types.Slider](#libsettingstypeslider) | Slider next to the checkbox |
+
+## LibSettings.Types.DropDown
+
+**Inherits:** [LibSettings.Setting](#libsettingssetting)
+
+**Description:** Dropdown with single value selection.
+
+**Template:** `SettingsDropDownControlTemplate`
+
+| Field | Type | Description |
+|-------|------|-------------|
+| default | any | Default value of the dropdown |
+| options | [LibSettings.Options](#libsettingsoptions) / [LibSettings.OptGen](#libsettingsoptgen) | Options table or generator |
+
+## LibSettings.Types.Element
+
+**Inherits:** [LibSettings.Variable](#libsettingsvariable)
+
+**Description:** Generic element with a name container in a vertical layout. Used for custom widgets.
+
+**Template:** `SettingsListElementTemplate`
+
+| Field | Type | Description |
+|-------|------|-------------|
+| width | number | Width of the element (default: 280px) |
+| height | number | Height of the element (default: 26px) |
+| extent | number | Extent of the element (height + padding) |
+
+## LibSettings.Types.ExpandableSection
+
+**Inherits:** [LibSettings.ListItem](#libsettingslistitem)
+
+**Description:** Inline section that can be expanded and collapsed, and hides/shows child widgets in response.
+
+**Template:** `SettingsExpandableSectionTemplate`
+
+| Field | Type | Description |
+|-------|------|-------------|
+| expanded | boolean | Whether the section is expanded or not |
+
+## LibSettings.Types.Header
+
+**Inherits:** [LibSettings.ListItem](#libsettingslistitem)
+
+**Description:** Simple text header in a vertical layout.
+
+**Template:** `SettingsListSectionHeaderTemplate`
+
+## LibSettings.Types.Key
+
+**Inherits:** [LibSettings.Setting](#libsettingssetting)
+
+**Description:** Custom binding container which responds to keyboard and gamepad input.
+
+**Template:** `CustomBindingButtonTemplate`
+
+| Field | Type | Description |
+|-------|------|-------------|
+| agnostic | boolean | Key chord is agnostic to meta key side |
+| single | boolean | Key chord is single key |
+
+## LibSettings.Types.Slider
+
+**Inherits:** [LibSettings.Setting](#libsettingssetting)
+
+**Template:** `SettingsSliderControlTemplate`
+
+| Field | Type | Description |
+|-------|------|-------------|
+| default | number | Default value of the slider |
+| min | number | Minimum value of the slider |
+| max | number | Maximum value of the slider |
+| step | number | Step value of the slider |
+| format | function | Function to format the slider value |
+
+## LibSettings.Types.Spacer
+
+**Inherits:** [LibSettings.ListItem](#libsettingslistitem)
+
+**Description:** A blank line in a vertical layout.
+
+**Template:** `SettingsCategoryListSpacerTemplate`
 
 # Result
 
@@ -483,6 +483,27 @@ local dropDownProps = {
 
 # Internal
 
+## Blizzard.Anchor
+
+**Description:** Internal object containing an anchor point with X and Y offsets.
+
+| Field | Type | Description |
+|-------|------|-------------|
+| p | [FramePoint](https://warcraft.wiki.gg/wiki/FramePoint) | Anchor point relative to parent
+| x | number | X-offset
+| y | number | Y-offset
+
+## Blizzard.Option
+
+**Description:** Internal object containing a dropdown option.
+
+| Field | Type | Description |
+|-------|------|-------------|
+| value | any | Value of the option |
+| name  | string | Display name of the option |
+| tooltip | string | Optional tooltip line for the option |
+| disabled | boolean | Option is disabled |
+
 ## Blizzard.Initializer
 
 **Inherits:** `SettingsListElementInitializer`
@@ -628,24 +649,3 @@ local dropDownProps = {
 | GetFrame | method | Returns the frame of the settings canvas layout. |
 | AddAnchorPoint | method | Adds [Blizzard.Anchor](#blizzardanchor) to the settings canvas layout. |
 | GetAnchorPoints | method | Returns the anchor points of the settings canvas layout. |
-
-## Blizzard.Anchor
-
-**Description:** Internal object containing an anchor point with X and Y offsets.
-
-| Field | Type | Description |
-|-------|------|-------------|
-| p | [FramePoint](https://warcraft.wiki.gg/wiki/FramePoint) | Anchor point relative to parent
-| x | number | X-offset
-| y | number | Y-offset
-
-## Blizzard.Option
-
-**Description:** Internal object containing a dropdown option.
-
-| Field | Type | Description |
-|-------|------|-------------|
-| value | any | Value of the option |
-| name  | string | Display name of the option |
-| tooltip | string | Optional tooltip line for the option |
-| disabled | boolean | Option is disabled |
