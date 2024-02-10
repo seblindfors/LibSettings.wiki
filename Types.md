@@ -38,7 +38,7 @@
 | set | function | Callback function for setting a value |
 | get | function | Function to get current value |
 | key | any | Optional key for value in storage table |
-| table | table|string | Table/global ref. to store value |
+| table | table / string | Table/global ref. to store value |
 
 # Category
 
