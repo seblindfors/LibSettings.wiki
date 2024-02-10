@@ -104,7 +104,7 @@ otherwise it will be registered with `Settings.RegisterVerticalLayoutSubcategory
 
 ## LibSettings.Types.CheckBoxDropDown
 
-**Inherits:** [LibSettings.Types.CheckBox](#libsettingstypecheckbox)
+**Inherits:** [LibSettings.Types.CheckBox](#libsettingstypescheckbox)
 
 **Description:** Combines a checkbox with a dropdown. The dropdown is disabled when the checkbox is unchecked.
 
@@ -112,11 +112,11 @@ otherwise it will be registered with `Settings.RegisterVerticalLayoutSubcategory
 
 | Field | Type | Description |
 |-------|------|-------------|
-| [1] | [LibSettings.Types.DropDown](#libsettingstypedropdown) | Dropdown next to the checkbox |
+| [1] | [LibSettings.Types.DropDown](#libsettingstypesdropdown) | Dropdown next to the checkbox |
 
 ## LibSettings.Types.CheckBoxSlider
 
-**Inherits:** [LibSettings.Types.CheckBox](#libsettingstypecheckbox)
+**Inherits:** [LibSettings.Types.CheckBox](#libsettingstypescheckbox)
 
 **Description:** Combines a checkbox with a slider. The slider is disabled when the checkbox is unchecked.
 
@@ -124,7 +124,7 @@ otherwise it will be registered with `Settings.RegisterVerticalLayoutSubcategory
 
 | Field | Type | Description |
 |-------|------|-------------|
-| [1] | [LibSettings.Types.Slider](#libsettingstypeslider) | Slider next to the checkbox |
+| [1] | [LibSettings.Types.Slider](#libsettingstypesslider) | Slider next to the checkbox |
 
 ## LibSettings.Types.DropDown
 
