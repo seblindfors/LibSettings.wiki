@@ -441,7 +441,7 @@ LibSettings({
 
 ## LibSettings.OptGen
 
-`fun(internal: LibSettings.Setting) : LibSettings.Option[]`
+`fun(internal: LibSettings.Setting) : Blizzard.Option[]`
 
 **Description:** Generates options for a registered setting. It takes one parameter: the properties table of the setting (`internal: LibSettings.Setting`). The function returns an array of options for the setting.
 
