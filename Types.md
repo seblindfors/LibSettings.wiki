@@ -126,6 +126,16 @@ otherwise it will be registered with `Settings.RegisterVerticalLayoutSubcategory
 |-------|------|-------------|
 | [1] | [LibSettings.Types.Slider](#libsettingstypesslider) | Slider next to the checkbox |
 
+## LibSettings.Types.Color
+
+**Inherits:** [LibSettings.Setting](#libsettingssetting)
+
+**Template:** `SettingsListElementTemplate`
+
+| Field | Type | Description |
+|-------|------|-------------|
+| default | string | Default value of the color in hex |
+
 ## LibSettings.Types.DropDown
 
 **Inherits:** [LibSettings.Setting](#libsettingssetting)
