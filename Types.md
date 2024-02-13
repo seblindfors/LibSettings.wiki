@@ -130,6 +130,8 @@ otherwise it will be registered with `Settings.RegisterVerticalLayoutSubcategory
 
 **Inherits:** [LibSettings.Setting](#libsettingssetting)
 
+**Description:** Color in eight-digit hex notation.
+
 **Template:** `SettingsListElementTemplate`
 
 | Field | Type | Description |
