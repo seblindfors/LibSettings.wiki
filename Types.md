@@ -136,7 +136,7 @@ otherwise it will be registered with `Settings.RegisterVerticalLayoutSubcategory
 
 | Field | Type | Description |
 |-------|------|-------------|
-| default | string | Default value of the color in hex |
+| default | string | Default value of the color in hex (8 digits) |
 
 ## LibSettings.Types.DropDown
 
