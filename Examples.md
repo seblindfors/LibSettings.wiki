@@ -4,7 +4,7 @@
 local Lib = LibStub('LibSettings');
 local myObject;
 
-Lib:LoadAddOnCategory('LibSettings', function()
+Lib:LoadAddOnCategory('MyAddOn', function()
     -- Initialize the saved variables, or load from already existing
     MyAddOn_SavedVars = MyAddOn_SavedVars or {
         checkBox = false;
