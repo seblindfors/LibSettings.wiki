@@ -1,5 +1,3 @@
-# LibSettings
-
 LibSettings is an API wrapper designed to simplify the process of creating settings layouts in World of Warcraft. It leverages the native Settings API provided by the game, but is considerably less verbose when defining and managing settings. 
 
 ## Functions
