@@ -6,6 +6,7 @@
 |-------|------|-------------|
 | name  | string | Display name of the element |
 | id    | string | Generative identifier of the element |
+| type  | function | Factory function (optional, can be resolved implicitly) |
 
 ## LibSettings.Canvas
 **Inherits:** [Frame](https://warcraft.wiki.gg/wiki/UIOBJECT_Frame)
