@@ -125,3 +125,33 @@ end, function(result)
     print("My slider's current value is:", MyAddOn_SavedVars.subCategory.slider); -- 200 
 end)
 ```
+
+# Category with subcategory
+
+```lua
+Lib({
+    name  = 'My AddOn';
+    id    = 'myAddOn';
+    table = MyAddOn_SavedVars;
+    {
+        {
+            name    = 'My Check Box';
+            id      = 'checkBox';
+            tooltip = 'A simple checkbox to control a boolean value.';
+            default = true;
+        };
+        {
+            name    = 'My Subcategory';
+            id      = 'mySubCat';
+            {
+                {
+                    name    = 'Meow';
+                    id      = 'subliminalCatCheckBox';
+                    tooltip = 'A simple checkbox to control a boolean value.';
+                    default = true;
+                };
+            };
+        };
+    };
+})
+```
